@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Panel</title>
+  <style>
+    body {
+      background: #000;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      max-width: 600px;
+      margin: 20px auto;
+      padding: 20px;
+    }
+    input, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+    }
+    button {
+      background: #1d9bf0;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Admin Panel</h1>
+
+  <label>Profile Image:</label>
+  <input type="file" id="profileImageInput" accept="image/*">
+
+  <label>Banner Image:</label>
+  <input type="file" id="bannerImageInput" accept="image/*">
+
+  <label>Name:</label>
+  <input type="text" id="nameInput" placeholder="Name">
+
+  <label>Username (@handle):</label>
+  <input type="text" id="usernameInput" placeholder="@handle">
+
+  <label>Bio:</label>
+  <textarea id="bioInput" placeholder="Your bio..."></textarea>
+
+  <label>Following:</label>
+  <input type="number" id="followingInput" min="0">
+
+  <label>Followers:</label>
+  <input type="number" id="followersInput" min="0">
+
+  <label>Post 1:</label>
+  <textarea id="post1Input" placeholder="Post content..."></textarea>
+
+  <label>Post 2:</label>
+  <textarea id="post2Input" placeholder="Post content..."></textarea>
+
+  <button id="saveBtn">Save Changes</button>
+   <a href="index.html">
+  <button class="edit-btn" style="background-color: green;">View profile</button>
+</a>
+
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
